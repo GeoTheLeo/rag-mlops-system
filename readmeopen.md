@@ -1,0 +1,1 @@
+A production-style, event-driven MLOps pipeline that transforms structured data into a semantic retrieval system, with modular components for orchestration, model tracking, monitoring, and automated retraining—designed to mirror AWS services using open-source tools.
